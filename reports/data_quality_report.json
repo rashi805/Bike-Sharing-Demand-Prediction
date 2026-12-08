@@ -1,0 +1,181 @@
+{
+  "dataset_file": "data/SeoulBikeData.csv",
+  "rows": 8760,
+  "columns": 14,
+  "column_names": [
+    "date",
+    "rented_bike_count",
+    "hour",
+    "temperature_c",
+    "humidity_percent",
+    "wind_speed_mps",
+    "visibility_10m",
+    "dew_point_temperature_c",
+    "solar_radiation_mj_m2",
+    "rainfall_mm",
+    "snowfall_cm",
+    "seasons",
+    "holiday",
+    "functioning_day"
+  ],
+  "date_start": "2017-12-01",
+  "date_end": "2018-11-30",
+  "unique_dates": 365,
+  "expected_dates": 365,
+  "dates_with_24_unique_hours": 365,
+  "missing_dates": [],
+  "duplicate_rows": 0,
+  "duplicate_date_hour_records": 0,
+  "missing_values": {
+    "date": 0,
+    "rented_bike_count": 0,
+    "hour": 0,
+    "temperature_c": 0,
+    "humidity_percent": 0,
+    "wind_speed_mps": 0,
+    "visibility_10m": 0,
+    "dew_point_temperature_c": 0,
+    "solar_radiation_mj_m2": 0,
+    "rainfall_mm": 0,
+    "snowfall_cm": 0,
+    "seasons": 0,
+    "holiday": 0,
+    "functioning_day": 0
+  },
+  "target": {
+    "minimum": 0,
+    "maximum": 3556,
+    "mean": 704.6020547945205,
+    "median": 504.5,
+    "total_rentals": 6172314
+  },
+  "categorical_values": {
+    "seasons": [
+      "Autumn",
+      "Spring",
+      "Summer",
+      "Winter"
+    ],
+    "holiday": [
+      "Holiday",
+      "No Holiday"
+    ],
+    "functioning_day": [
+      "No",
+      "Yes"
+    ]
+  },
+  "numeric_summary": {
+    "rented_bike_count": {
+      "count": 8760.0,
+      "mean": 704.6020547945205,
+      "std": 644.9974677392156,
+      "min": 0.0,
+      "25%": 191.0,
+      "50%": 504.5,
+      "75%": 1065.25,
+      "max": 3556.0
+    },
+    "hour": {
+      "count": 8760.0,
+      "mean": 11.5,
+      "std": 6.922581688234342,
+      "min": 0.0,
+      "25%": 5.75,
+      "50%": 11.5,
+      "75%": 17.25,
+      "max": 23.0
+    },
+    "temperature_c": {
+      "count": 8760.0,
+      "mean": 12.882922374429223,
+      "std": 11.944825230027947,
+      "min": -17.8,
+      "25%": 3.5,
+      "50%": 13.7,
+      "75%": 22.5,
+      "max": 39.4
+    },
+    "humidity_percent": {
+      "count": 8760.0,
+      "mean": 58.226255707762554,
+      "std": 20.36241330156561,
+      "min": 0.0,
+      "25%": 42.0,
+      "50%": 57.0,
+      "75%": 74.0,
+      "max": 98.0
+    },
+    "wind_speed_mps": {
+      "count": 8760.0,
+      "mean": 1.7249086757990868,
+      "std": 1.036299993402556,
+      "min": 0.0,
+      "25%": 0.9,
+      "50%": 1.5,
+      "75%": 2.3,
+      "max": 7.4
+    },
+    "visibility_10m": {
+      "count": 8760.0,
+      "mean": 1436.825799086758,
+      "std": 608.2987119840188,
+      "min": 27.0,
+      "25%": 940.0,
+      "50%": 1698.0,
+      "75%": 2000.0,
+      "max": 2000.0
+    },
+    "dew_point_temperature_c": {
+      "count": 8760.0,
+      "mean": 4.073812785388128,
+      "std": 13.06036933814979,
+      "min": -30.6,
+      "25%": -4.7,
+      "50%": 5.1,
+      "75%": 14.8,
+      "max": 27.2
+    },
+    "solar_radiation_mj_m2": {
+      "count": 8760.0,
+      "mean": 0.5691107305936073,
+      "std": 0.8687462422391532,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.01,
+      "75%": 0.93,
+      "max": 3.52
+    },
+    "rainfall_mm": {
+      "count": 8760.0,
+      "mean": 0.14868721461187215,
+      "std": 1.1281929687321486,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 35.0
+    },
+    "snowfall_cm": {
+      "count": 8760.0,
+      "mean": 0.07506849315068492,
+      "std": 0.4367461811249922,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 8.8
+    }
+  },
+  "target_correlations": {
+    "hour": 0.41025729132248523,
+    "temperature_c": 0.5385581530139775,
+    "humidity_percent": -0.1997801670008977,
+    "wind_speed_mps": 0.12110844818838686,
+    "visibility_10m": 0.1992802967313591,
+    "dew_point_temperature_c": 0.3797881212449714,
+    "solar_radiation_mj_m2": 0.26183698550959167,
+    "rainfall_mm": -0.12307395980285028,
+    "snowfall_cm": -0.1418036499974597
+  }
+}

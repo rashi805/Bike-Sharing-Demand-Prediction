@@ -1,0 +1,95 @@
+{
+  "selected_model": "HistGradientBoosting Regressor",
+  "selection_basis": "lowest mean MAE across expanding-window TimeSeriesSplit folds on training data",
+  "cross_validation_metrics": {
+    "mae": 321.0053188898889,
+    "mse": 210967.86522382125,
+    "rmse": 459.31238305081786,
+    "r2": 0.39734107703489685
+  },
+  "untouched_chronological_test_metrics": {
+    "mae": 194.09655907822398,
+    "mse": 72107.65160840104,
+    "rmse": 268.52867930334935,
+    "r2": 0.8083143403174033
+  },
+  "test_period": {
+    "start": "2018-09-19T00:00:00",
+    "end": "2018-11-30T23:00:00",
+    "records": 1752
+  },
+  "metric_notes": {
+    "mae": "Average absolute error in rentals; easier to interpret than squared errors.",
+    "mse": "Mean squared error; gives larger residuals more weight.",
+    "rmse": "Square root of MSE, in rentals, and sensitive to large errors.",
+    "r2": "Relative variance explained versus a constant-mean baseline; can be negative and is not a percent accuracy."
+  },
+  "model_comparison": [
+    {
+      "model": "HistGradientBoosting Regressor",
+      "cv_mae": 321.0053188898889,
+      "cv_mse": 210967.86522382125,
+      "cv_rmse": 459.31238305081786,
+      "cv_r2": 0.39734107703489685,
+      "test_mae": 194.09655907822398,
+      "test_mse": 72107.65160840104,
+      "test_rmse": 268.52867930334935,
+      "test_r2": 0.8083143403174033
+    },
+    {
+      "model": "Random Forest Regressor",
+      "cv_mae": 323.5924593207041,
+      "cv_mse": 213466.68641353372,
+      "cv_rmse": 462.0245517432312,
+      "cv_r2": 0.3910368079547632,
+      "test_mae": 217.9278607421245,
+      "test_mse": 91564.98066572793,
+      "test_rmse": 302.59705990925943,
+      "test_r2": 0.7565904126506129
+    },
+    {
+      "model": "Gradient Boosting Regressor",
+      "cv_mae": 349.3589672343748,
+      "cv_mse": 228141.8458015149,
+      "cv_rmse": 477.641964029036,
+      "cv_r2": 0.3508291126934176,
+      "test_mae": 278.83721957125897,
+      "test_mse": 147691.71114673157,
+      "test_rmse": 384.30679300102355,
+      "test_r2": 0.6073872543435543
+    },
+    {
+      "model": "Decision Tree Regressor",
+      "cv_mae": 353.27303973085935,
+      "cv_mse": 266729.879927317,
+      "cv_rmse": 516.4589818439766,
+      "cv_r2": 0.2752789879407788,
+      "test_mae": 283.10744863013696,
+      "test_mse": 176242.67679475658,
+      "test_rmse": 419.81266869254506,
+      "test_r2": 0.5314894742502805
+    },
+    {
+      "model": "Linear Regression",
+      "cv_mae": 491.65515423528905,
+      "cv_mse": 461846.1581647245,
+      "cv_rmse": 679.5926413409171,
+      "cv_r2": -0.2348627312378604,
+      "test_mae": 818.8351539055718,
+      "test_mse": 883733.761168443,
+      "test_rmse": 940.071146865195,
+      "test_r2": -1.349252613485739
+    },
+    {
+      "model": "Dummy Regressor",
+      "cv_mae": 573.2313392217983,
+      "cv_mse": 641936.1762234163,
+      "cv_rmse": 801.2091962923394,
+      "cv_r2": -0.5335610675675883,
+      "test_mae": 500.9993767722733,
+      "test_mse": 380466.0038822437,
+      "test_rmse": 616.8192635466597,
+      "test_r2": -0.011402747339956498
+    }
+  ]
+}
